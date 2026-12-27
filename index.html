@@ -1,7 +1,8 @@
-상단에 A4 세로 / A4 가로 전환 탭을 추가해, 선택한 방향에 맞춰 화면 미리보기와 인쇄(PDF 저장) 규격이 자동으로 바뀌도록 전체 코드를 다시 작성했습니다.
- * A4 세로 탭: 8칸 × 8줄 (칸 크기 23mm)
- * A4 가로 탭: 12칸 × 6줄 (칸 크기 22mm)
- * 인쇄/PDF 자동 연동: JavaScript로 <style id="printPageStyle">을 동적으로 바꿔주므로, 탭을 전환하고 PDF 저장 / 인쇄를 누르면 별도 설정 없이 해당 방향(세로/가로)으로 출력됩니다.
+* A4 세로 탭: 8칸 × 8줄 (칸 크기 23mm)
+
+* A4 가로 탭: 12칸 × 6줄 (칸 크기 22mm)
+
+<style id="printPageStyle">을 동적으로 바꿔주므로, 탭을 전환하고 PDF 저장 / 인쇄를 누르면 별도 설정 없이 해당 방향(세로/가로)으로 출력됩니다.
 <!DOCTYPE html>
 <html lang="ko">
 <head>
@@ -60,7 +61,7 @@
       justify-content: space-between;
       align-items: center;
       gap: 12px;
-      margin-bottom: 14px;
+      margin-bottom: 24px;
     }
 
     .controls h1 {
